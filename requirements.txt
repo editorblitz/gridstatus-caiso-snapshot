@@ -1,0 +1,5 @@
+flask>=2.3.0
+pandas>=2.0.0
+gridstatusio
+pytz
+python-dotenv
